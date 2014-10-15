@@ -2,4 +2,6 @@ Using c:geo Wear is simple. After you've installed the app, it will also be inst
 
 ![Screenshot of Geocache page](http://i.imgur.com/mxQ7QtP.jpg)
 
+(Note: The 'Android Wear' button in c:geo will not appear unless c:geo Wear is already installed.)
+
 The app will launch immediately on your watch. It can be closed either by swiping to the right or by selecting the "c:geo Wear" notification placed in your phone's notification bar.
