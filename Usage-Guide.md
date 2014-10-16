@@ -10,4 +10,4 @@ To use c:geo Wear to navigate to a geocache, you simply need to launch c:geo and
 
 (Note: The 'Android Wear' button in c:geo will not appear unless c:geo Wear is already installed.)
 
-The app will launch immediately on your watch. It can be closed either by swiping from left to right on your watch's display or by selecting the "c:geo Wear" notification placed in your phone's notification bar.
+The app will launch immediately on your watch. It can be closed either by swiping from left to right on your watch's display or by selecting the "c:geo Wear" notification placed in your phone's notification bar. The app will keep your watch's screen on until you close it, so be sure to do so once you've found your geocache.
