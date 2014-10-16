@@ -2,7 +2,7 @@ Using c:geo Wear is simple:
 
 After you've installed the app, it will also be installed automatically on your Android Wear watch. There is no need to launch the app manually on your phone or your watch.
 
-**Note: due to the way Android Wear apps currently function, you do need to start the app on your phone one time before it will work.**
+**Note: due to the way Android Wear apps currently function, you need to start the app on your phone one time before it will work.**
 
 To use c:geo Wear to navigate to a geocache, you simply need to launch c:geo and press the 'Android Wear' button in the Navigation menu for the cache you've selected, as seen below:
 
